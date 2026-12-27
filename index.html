@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Farhan.Yt.com — Professional Gamer</title>
+  <meta name="description" content="Play games with me! Roblox username, Free Fire UID, and official social links." />
+
+  <!-- Favicon (ব্রাউজার ট্যাবে লোগো দেখাবে) -->
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <!-- Social Share Preview -->
+  <meta property="og:title" content="Farhan.Yt.com — Professional Gamer" />
+  <meta property="og:description" content="Play games with me! Copy my Roblox username & Free Fire UID." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="logo.png" />
+  <meta name="theme-color" content="#070b14" />
+
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: rgba(17, 24, 39, 0.85);
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent2: #6366f1;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Bengali", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(600px circle at 20% 15%, rgba(56, 189, 248, 0.14), transparent 60%),
+        radial-gradient(600px circle at 80% 85%, rgba(99, 102, 241, 0.16), transparent 60%),
+        var(--bg);
+      display: grid;
+      place-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 22px 24px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      text-align: center;
+    }
+
+    .brand-bar {
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .logo-wrap {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 0 26px rgba(56, 189, 248, 0.35);
+      display: grid;
+      place-items: center;
+    }
+
+    .logo-img, .logo-fallback {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #0f172a;
+    }
+
+    .logo-fallback {
+      display: none;
+      place-items: center;
+      font-size: 1.9rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: #fff;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 6px 0 4px;
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+
+    .tagline {
+      margin: 0 0 22px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .section-label {
+      text-align: left;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 14px 4px 8px;
+    }
+
+    .id-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      text-align: left;
+    }
+
+    .id-title {
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    .id-value {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #fff;
+      word-break: break-all;
+    }
+
+    .id-value.na {
+      color: #64748b;
+      font-weight: 600;
+    }
+
+    .copy-btn {
+      border: 0;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 8px 14px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+
+    .copy-btn:active { transform: scale(0.96); }
+    .copy-btn.copied { background: #10b981; }
+
+    .copy-btn.na-btn {
+      background: rgba(51, 65, 85, 0.9);
+      color: #cbd5e1;
+    }
+
+    .copy-btn.na-btn.clicked {
+      background: #ef4444;
+      color: #fff;
+    }
+
+    .links {
+      display: grid;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      color: var(--text);
+      background: rgba(30, 41, 59, 0.75);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 16px;
+      font-weight: 650;
+      font-size: 0.95rem;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+    }
+
+    .link-btn:hover {
+      background: rgba(51, 65, 85, 0.85);
+      border-color: rgba(56, 189, 248, 0.45);
+      transform: translateY(-1px);
+    }
+
+    .arrow { color: var(--muted); font-size: 1rem; }
+
+    footer {
+      margin-top: 22px;
+      font-size: 0.76rem;
+      color: #64748b;
+    }
+
+    /* Toast Message */
+    #toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #1e293b;
+      color: #fff;
+      border: 1px solid rgba(239, 68, 68, 0.5);
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+    #toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="brand-bar">Farhan.Yt.com</div>
+
+    <div class="logo-wrap">
+      <img
+        src="logo.png"
+        alt="Farhan.Yt Logo"
+        class="logo-img"
+        onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='grid';"
+      />
+      <div id="logoFallback" class="logo-fallback">FY</div>
+    </div>
+
+    <h1>Farhan.Yt.com</h1>
+    <p class="subtitle">Professional Gamer</p>
+    <p class="tagline">Play games with me • Add my IDs below</p>
+
+    <div class="section-label">Game IDs</div>
+
+    <div class="id-card">
+      <div>
+        <div class="id-title">Roblox Username</div>
+        <div class="id-value" id="roblox-id">Freak22936</div>
+      </div>
+      <button class="copy-btn" onclick="copyText('roblox-id', this)">Copy</button>
+    </div>
+
+    <div class="id-card">
+      <div>
+        <div class="id-title">Free Fire UID</div>
+        <div class="id-value" id="ff-id">13261424409</div>
+      </div>
+      <button class="copy-btn" onclick="copyText('ff-id', this)">Copy</button>
+    </div>
+
+    <div class="id-card">
+      <div>
+        <div class="id-title">CS2</div>
+        <div class="id-value na">Coming soon</div>
+      </div>
+      <button class="copy-btn na-btn" onclick="notAvailable('CS2', this)">View</button>
+    </div>
+
+    <div class="id-card">
+      <div>
+        <div class="id-title">PUBG</div>
+        <div class="id-value na">Coming soon</div>
+      </div>
+      <button class="copy-btn na-btn" onclick="notAvailable('PUBG', this)">View</button>
+    </div>
+
+    <div class="section-label">Official Links</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com" target="_blank" rel="noopener">
+        <span>YouTube Channel</span>
+        <span class="arrow">↗</span>
+      </a>
+      <a class="link-btn" href="https://discord.com" target="_blank" rel="noopener">
+        <span>Discord Server</span>
+        <span class="arrow">↗</span>
+      </a>
+      <a class="link-btn" href="https://tiktok.com" target="_blank" rel="noopener">
+        <span>TikTok Profile</span>
+        <span class="arrow">↗</span>
+      </a>
+      <a class="link-btn" href="https://facebook.com" target="_blank" rel="noopener">
+        <span>Facebook Page</span>
+        <span class="arrow">↗</span>
+      </a>
+    </div>
+
+    <footer>© 2026 Farhan.Yt.com</footer>
+  </main>
+
+  <div id="toast">Not Available</div>
+
+  <script>
+    function copyText(elementId, btn) {
+      const value = document.getElementById(elementId).innerText.trim();
+      navigator.clipboard.writeText(value).then(() => {
+        const prev = btn.innerText;
+        btn.innerText = "Copied!";
+        btn.classList.add("copied");
+        setTimeout(() => {
+          btn.innerText = prev;
+          btn.classList.remove("copied");
+        }, 1500);
+      });
+    }
+
+    function notAvailable(gameName, btn) {
+      const toast = document.getElementById("toast");
+      toast.innerText = gameName + " — Not Available";
+      toast.classList.add("show");
+
+      const prev = btn.innerText;
+      btn.innerText = "Not Available";
+      btn.classList.add("clicked");
+
+      setTimeout(() => {
+        toast.classList.remove("show");
+        btn.innerText = prev;
+        btn.classList.remove("clicked");
+      }, 1600);
+    }
+  </script>
+</body>
+</html>
